@@ -11,8 +11,6 @@ We cant sell you the idea, so we have reviews about Virtutorture netizens.
 
 >*"ok"* - hiivemiind
 >
->*"A unique and challenging gimmick map, with a bunch of interesting concepts."* - samwiserobert
->
 >*"you are not cooking shit"* - benjaminhernandez9528
 >
 >*"this is the best map ever"* - punchableplushie
