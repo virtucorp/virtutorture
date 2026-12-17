@@ -46,8 +46,8 @@ loadpoint guide: [STILL NO LINK YET 🐢🐢]
 devlogs: [TOO LAZY FOR LINK 🐎🐎]
 
 
-
-## VIRTWOTORTURE (in game) credits
+## Contributions
+### VIRTWOTORTURE (in game) credits
 - punchableplushie - map developer, playtesting, map designer, and owner
 - hiivemiind - playtesting, Graphic Designer, and map designer
 - samwiserobert - playtesting
@@ -58,8 +58,8 @@ devlogs: [TOO LAZY FOR LINK 🐎🐎]
 - killespefel - playtesting
 - moosemadeofspam - playtesting
 
-### Github Credits
-- [hyerland](https://github.com/hyerland) - Lead Maintainer of the GitHub Repository (not anymore)
+### GitHub
+- [@adamgdegr](https://github.com/adamgdegr) - Contributor
 
 Additional credits go the the New Blood development team and ULTRAKILL developers
 
