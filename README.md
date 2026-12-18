@@ -1,13 +1,13 @@
 ![Virtutorture Banner](/virutorture.png)
 
-A custom sandbox ULTRAKILL map, created by punchableplushie.
+a custom ultrakill level built entirely in the vanilla sandbox focused on platforming, combat, and micromanagement in a way, created by yours truly (sorry) punchableplushie!!
 
-> [!WARNING]
-> Virutorture is currently being worked on and can result in unwanted performance issues or overall terrible map design.
+> [!NOTE]
+> VIRTWOTORTURE is pronounced vir-two-torture.
 >
-> This is TESTED to not work on 3DS, Gameboy, or the Wii
+> that is the only way to pronounce it, any other way is WRONG
 
-We cant sell you the idea, so we have reviews about Virtutorture netizens.
+we can sell you the idea, but to sell you it MORE heres words from our virtuitizens!!
 
 >*"ok"* - hiivemiind
 >
@@ -37,14 +37,30 @@ We cant sell you the idea, so we have reviews about Virtutorture netizens.
 > [!NOTE]
 > If you had ultrakill open and "Manage Saves" open and the map does not show up, please reopen "Manage Saves" that should fix it not showing up.
 
+<!--
+## guides and devlogs!!
 
-## Credits
-- punchableplushie - Map Developer, Playtesting, and Owner
-- hiivemiind - Playtesting, Graphic Designer, and Map Developer
-- samwiserobert - Playtesting
+installation guide for every part/level: [NO LINK YET 🦞🦞]
 
-### Github Credits
-- [hyerland](https://github.com/hyerland) - Lead Maintainer of the GitHub Repository
+loadpoint guide: [STILL NO LINK YET 🐢🐢]
+
+devlogs: [TOO LAZY FOR LINK 🐎🐎]
+-->
+
+## Contributions
+### VIRTWOTORTURE (in game) credits
+- punchableplushie - map developer, playtesting, map designer, and owner
+- hiivemiind - playtesting, Graphic Designer, and map designer
+- samwiserobert - playtesting
+- sub1ce - playtesting
+- fizzyfal - playtesting
+- d3lta - playtesting
+- velozare - playtesting
+- killespefel - playtesting
+- moosemadeofspam - playtesting
+
+### GitHub
+- [@adamgdegr](https://github.com/adamgdegr) - Contributor
 
 Additional credits go the the New Blood development team and ULTRAKILL developers
 
