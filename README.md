@@ -37,6 +37,7 @@ we can sell you the idea, but to sell you it MORE heres words from our virtuitiz
 > [!NOTE]
 > If you had ultrakill open and "Manage Saves" open and the map does not show up, please reopen "Manage Saves" that should fix it not showing up.
 
+<!--
 ## guides and devlogs!!
 
 installation guide for every part/level: [NO LINK YET 🦞🦞]
@@ -44,7 +45,7 @@ installation guide for every part/level: [NO LINK YET 🦞🦞]
 loadpoint guide: [STILL NO LINK YET 🐢🐢]
 
 devlogs: [TOO LAZY FOR LINK 🐎🐎]
-
+-->
 
 ## Contributions
 ### VIRTWOTORTURE (in game) credits
